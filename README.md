@@ -33,11 +33,15 @@ Diğer ekran görüntüleri, mobil portre görünümleri ve farklı ışık koş
 - **Web:** `Web/index.html` dosyasını güncel bir tarayıcıda aç. Oyun dosyaları
   klasörde bulunduğundan, indirdikten sonra çevrimdışı oynanabilir. PWA olarak
   yükleme ve çevrimdışı önbellek için klasörü HTTPS veya localhost üzerinden sun.
-- **Windows:** GitHub deposundaki **Releases** bölümünden kurulum dosyasını veya
-  taşınabilir sürümü indir. Taşınabilir sürüm kurulum gerektirmez; kurulum dosyası
-  kullanıcı hesabına yükler.
-- **Android:** `Android/Suzul-v1.0.0.apk` dosyasını telefona aktar ve aç. Android,
+- **Windows:** [Kurulum dosyasını indir](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-Setup-1.0.0.exe)
+  veya [taşınabilir sürümü indir](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-Portable-1.0.0.exe).
+  Taşınabilir sürüm kurulum gerektirmez; kurulum dosyası kullanıcı hesabına yükler.
+- **Android:** [APK'yı indir](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-v1.0.0.apk)
+  veya `Android/Suzul-v1.0.0.apk` dosyasını telefona aktar ve aç. Android,
   dosya yöneticin için dış kaynaklardan uygulama yükleme izni isteyebilir.
+
+Tüm sürümlere [GitHub Releases sayfasından](https://github.com/Ez4d/suzul-free-flight/releases/latest)
+ulaşabilirsin.
 
 Windows paketleri imzasız olduğundan SmartScreen bilinmeyen yayıncı uyarısı
 gösterebilir. Android APK'sı kendinden imzalı bir anahtarla imzalanmıştır.

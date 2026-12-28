@@ -1,74 +1,75 @@
 # Suzul — Free Flight
 
-**Süzül, keşfet, gün batımını izle.** Suzul; kâğıt uçakla adalar, bulutlar ve
-gün batımı üzerinde özgürce süzüldüğün, rahatlatıcı bir uçuş oyunudur. Görev,
-puan tablosu veya zaman baskısı yok: kendi rotanı çiz ve manzaranın tadını çıkar.
+**Glide, explore, and watch the sunset.** Suzul is a relaxing paper-plane flight
+game where you soar freely over islands, clouds, and sunsets. There are no
+missions, leaderboards, or time limits: choose your own route and enjoy the view.
 
-Windows, Android ve web sürümleri bulunur. Oyun çevrimdışı çalışır; hesap,
-reklam veya oyun içi satın alma içermez. Arayüz dili İngilizcedir.
+Available for Windows, Android, and the web. The game works offline and has no
+accounts, ads, or in-game purchases. The game interface is in English.
 
-## Ekran görüntüleri
+## Screenshots
 
-### Oyun
+### Gameplay
 
-| Ana menü | Uçuş |
+| Home screen | In flight |
 |---|---|
-| ![Web sürümü — ana menü](Screenshots/web-home-desktop.png) | ![Web sürümü — uçuş](Screenshots/web-gameplay-desktop.png) |
+| ![Web edition — home screen](Screenshots/web-home-desktop.png) | ![Web edition — gameplay](Screenshots/web-gameplay-desktop.png) |
 
-### Mobil ve masaüstü
+### Mobile and desktop
 
-| Mobil ana menü | Mobil uçuş | Duraklatma |
+| Mobile home screen | Mobile gameplay | Pause screen |
 |---|---|---|
-| ![Mobil ana menü](Screenshots/web-home-mobile.png) | ![Mobil uçuş](Screenshots/web-gameplay-mobile.png) | ![Duraklatma ekranı](Screenshots/web-pause-desktop.png) |
+| ![Mobile home screen](Screenshots/web-home-mobile.png) | ![Mobile gameplay](Screenshots/web-gameplay-mobile.png) | ![Pause screen](Screenshots/web-pause-desktop.png) |
 
-| Ayarlar | Windows uygulaması |
+| Settings | Windows app |
 |---|---|
-| ![Ayarlar ekranı](Screenshots/web-settings-desktop.png) | ![Windows ana menüsü](Screenshots/desktop-packaged-home.png) |
+| ![Settings screen](Screenshots/web-settings-desktop.png) | ![Windows home screen](Screenshots/desktop-packaged-home.png) |
 
-Diğer ekran görüntüleri, mobil portre görünümleri ve farklı ışık koşulları
-`Screenshots/` klasöründedir.
+More screenshots, mobile portrait views, and different lighting conditions are
+available in [`Screenshots/`](Screenshots/).
 
-## Sürümler
+## Downloads
 
-- **Web:** `Web/index.html` dosyasını güncel bir tarayıcıda aç. Oyun dosyaları
-  klasörde bulunduğundan, indirdikten sonra çevrimdışı oynanabilir. PWA olarak
-  yükleme ve çevrimdışı önbellek için klasörü HTTPS veya localhost üzerinden sun.
-- **Windows:** [Kurulum dosyasını indir](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-Setup-1.0.0.exe)
-  veya [taşınabilir sürümü indir](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-Portable-1.0.0.exe).
-  Taşınabilir sürüm kurulum gerektirmez; kurulum dosyası kullanıcı hesabına yükler.
-- **Android:** [APK'yı indir](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-v1.0.0.apk)
-  veya `Android/Suzul-v1.0.0.apk` dosyasını telefona aktar ve aç. Android,
-  dosya yöneticin için dış kaynaklardan uygulama yükleme izni isteyebilir.
+- **Web:** Open `Web/index.html` in a modern browser. The game files are included
+  in the project, so you can play offline after downloading it. To install it as
+  a PWA and enable its offline cache, serve the folder over HTTPS or localhost.
+- **Windows:** [Download the installer](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-Setup-1.0.0.exe)
+  or [download the portable edition](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-Portable-1.0.0.exe).
+  The portable edition needs no installation; the installer installs the game
+  for your Windows user account.
+- **Android:** [Download the APK](https://github.com/Ez4d/suzul-free-flight/releases/download/v1.0.0/Suzul-v1.0.0.apk),
+  or open `Android/Suzul-v1.0.0.apk` on your phone. Android may ask you to allow
+  installation from unknown sources for your file manager.
 
-Tüm sürümlere [GitHub Releases sayfasından](https://github.com/Ez4d/suzul-free-flight/releases/latest)
-ulaşabilirsin.
+Find every edition on the
+[GitHub Releases page](https://github.com/Ez4d/suzul-free-flight/releases/latest).
 
-Windows paketleri imzasız olduğundan SmartScreen bilinmeyen yayıncı uyarısı
-gösterebilir. Android APK'sı kendinden imzalı bir anahtarla imzalanmıştır.
-İmzalama anahtarı ve parolaları bu depoya dahil değildir.
+Windows packages are unsigned, so SmartScreen may show an unknown-publisher
+warning. The Android APK is signed with a self-signed key. Signing keys and
+passwords are not included in this repository.
 
-> **Android test notu:** APK ve içindeki web içeriği yerel testlerle kontrol
-> edilmiştir; fiziksel cihazda veya emülatörde doğrulama yapılmamıştır.
-> Yaygın dağıtımdan önce hedef cihazlarda test edilmesi önerilir.
+> **Android testing note:** The APK and its web content were checked with local
+> tests, but were not verified on a physical device or emulator. Testing on
+> target devices is recommended before wider distribution.
 
-## Kontroller
+## Controls
 
-| İşlem | Windows / klavye | Telefon / dokunmatik |
+| Action | Windows / keyboard | Phone / touch |
 |---|---|---|
-| Yön verme | `W A S D` veya ok tuşları | Sol taraftaki joystick |
-| Hızlanma | `Space` tuşunu basılı tut | Sağdaki hızlanma düğmesini basılı tut |
-| Kamera değiştirme | `C` | Ekrandaki oyun kontrolleri |
-| Arayüzü göster/gizle | `H` | Ayarlar |
-| Duraklat/devam et | `Esc` veya `P` | Android geri düğmesi |
-| Tam ekran | `F11` veya `Alt+Enter` | Cihazın ekran yönü ve sistem arayüzü |
+| Steer | `W A S D` or arrow keys | Joystick on the left side |
+| Boost | Hold `Space` | Hold the boost button on the right |
+| Change camera | `C` | On-screen game controls |
+| Show/hide interface | `H` | Settings |
+| Pause/resume | `Esc` or `P` | Android Back button |
+| Toggle fullscreen | `F11` or `Alt+Enter` | Device display settings |
 
-Kamera seçenekleri takip, yakın takip ve birinci şahıs görünümlerini içerir.
+Camera options include chase, close-follow, and first-person views.
 
-## Kaynak kodundan çalıştırma
+## Build from source
 
-Geliştirme kaynakları ve derleme araçları `Source/` içindedir. Windows masaüstü
-geliştirmesi için Node.js 24 ve `Source/` klasöründe npm bağımlılıkları gerekir.
-Android derlemesi ayrıca JDK 17 veya üzerini ve Android SDK Platform 34'ü ister.
+Development source code and build tools are in `Source/`. Windows desktop
+development requires Node.js 24 and npm dependencies installed from `Source/`.
+Android builds also require JDK 17 or later and Android SDK Platform 34.
 
 ```powershell
 cd Source
@@ -77,44 +78,45 @@ npm run build:web
 npm run test:web
 ```
 
-Web testleri için Playwright'ın kullanabileceği bir Chromium kurulumu gerekir.
-Özel bir tarayıcı konumu kullanıyorsan `CHROME_PATH` ortam değişkenini ayarla.
-
-Diğer kullanılabilir komutlar:
+Other available commands:
 
 ```powershell
-npm start                 # Windows geliştirme sürümünü başlat
-npm run build:desktop     # Windows kurulum ve taşınabilir paketlerini üret
-npm run build:android     # İmzalı Android APK'sı üret
-npm run build:all         # Web, Windows ve Android paketlerini sırayla üret
+npm start                 # Launch the Windows development edition
+npm run build:desktop     # Build the Windows installer and portable edition
+npm run build:android     # Build a signed Android APK
+npm run build:all         # Build web, Windows, and Android editions in order
 ```
 
-Android sürümünü imzalı olarak yeniden derlemek için Android imzalama
-özelliklerini ve kişisel keystore dosyanı yerel olarak yapılandır. Bu gizli
-dosyaları depoya ekleme. Komutlar ve ayrıntılar `Source/tools/` altındadır.
+The web tests require a Chromium installation available to Playwright. To use a
+specific browser location, set the `CHROME_PATH` environment variable.
 
-## Depo yapısı
+To rebuild a signed Android edition, configure Android signing properties and
+your own keystore locally. Do not add signing secrets to the repository. Build
+scripts and additional details are in `Source/tools/`.
+
+## Repository layout
 
 ```text
-Android/       Android APK dağıtım dosyası
-PC/            Windows paketlerinin yerel kopyaları (Git'e eklenmez)
-Screenshots/   Uygulamadan alınmış ekran görüntüleri
-Source/        Electron, Android WebView, web kaynakları ve derleme araçları
-Web/           Tek sayfalı web oyunu ve PWA dosyaları
+Android/       Android APK distribution file
+PC/            Local Windows packages (not committed to Git)
+Screenshots/   Screenshots captured from the game
+Source/        Electron, Android WebView, web source, and build tools
+Web/           Single-page web game and PWA files
 ```
 
-Windows `.exe` paketleri 100 MB'den büyük olduğu için Git geçmişine eklenmez;
-indirilebilir derlemeler GitHub **Releases** bölümünde paylaşılır.
+Windows `.exe` packages are larger than GitHub's 100 MB file limit, so they are
+not stored in Git history. Downloadable Windows builds are published under
+GitHub **Releases**.
 
-## Gizlilik ve izinler
+## Privacy and permissions
 
-Oyun içeriği çevrimdışı çalışacak şekilde hazırlanmıştır. Android uygulaması
-internet izni istemez. Hesap, reklam, analiz/izleme veya çevrimiçi servis
-gerektirmez. Windows uygulaması da oyun için ağ bağlantısı kurmaz.
+The game is designed to work offline. The Android app does not request internet
+permission. The game requires no account, ads, analytics/tracking, or online
+services. The Windows app does not connect to the network for gameplay.
 
-## Lisans ve teşekkürler
+## License and credits
 
-Bu projenin lisansı MIT'tir; ayrıntılar için [`LICENSE`](LICENSE) dosyasına bak.
-Web oyunuyla birlikte dağıtılan Three.js MIT lisansını, Outfit projesinin
-yazıtipleri ise SIL Open Font License'ı kullanır; ilgili lisans bilgileri
-`Source/web/index.html` içinde yer alır.
+This project is licensed under the MIT License; see [`LICENSE`](LICENSE) for
+details. Three.js, distributed with the web game, is licensed under MIT.
+Fonts from the Outfit project use the SIL Open Font License. The corresponding
+license information is included in `Source/web/index.html`.

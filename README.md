@@ -116,7 +116,9 @@ services. The Windows app does not connect to the network for gameplay.
 
 ## License and credits
 
-This project is licensed under the MIT License; see [`LICENSE`](LICENSE) for
-details. Three.js, distributed with the web game, is licensed under MIT.
-Fonts from the Outfit project use the SIL Open Font License. The corresponding
-license information is included in `Source/web/index.html`.
+Suzul uses a custom, restrictive license: you may download, play, and share a
+free, unmodified copy, but you may not sell it, rebrand it, claim it as your
+own, or use its name or visuals to market your own work. This is not an
+OSI-approved Open Source license. Read [`LICENSE`](LICENSE) for the full terms
+and Turkish explanation. Third-party components retain their own licenses;
+Three.js and Outfit font notices are included in `Source/web/index.html`.

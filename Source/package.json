@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Suzul — a relaxing open-world paper plane game. Free flight, no rules, just glide.",
   "author": "Suzul",
-  "license": "MIT",
+  "license": "SEE LICENSE IN ../LICENSE",
   "main": "desktop/main.js",
   "private": true,
   "scripts": {

@@ -1,0 +1,72 @@
+{
+  "name": "suzul",
+  "productName": "Suzul",
+  "version": "1.0.0",
+  "description": "Suzul — a relaxing open-world paper plane game. Free flight, no rules, just glide.",
+  "author": "Suzul",
+  "license": "MIT",
+  "main": "desktop/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron . --windowed",
+    "start:fullscreen": "electron .",
+    "test:web": "node tools/test-web.js",
+    "build:web": "node tools/build-web.js",
+    "build:icons": "node tools/make-icons.js",
+    "build:desktop": "electron-builder --win nsis portable --x64",
+    "build:android": "node tools/build-android.js",
+    "build:all": "node tools/build-all.js"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "playwright-core": "^1.66.1",
+    "png-to-ico": "^3.0.2",
+    "sharp": "^0.35.6"
+  },
+  "build": {
+    "appId": "com.suzul.flight",
+    "productName": "Suzul",
+    "copyright": "Copyright © 2026 Suzul",
+    "asar": true,
+    "compression": "normal",
+    "directories": {
+      "output": "pc-build",
+      "buildResources": "desktop/assets"
+    },
+    "files": [
+      "desktop/main.js",
+      "desktop/preload.js",
+      "desktop/assets/icon.ico",
+      "desktop/assets/icon.png",
+      "web/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "desktop/assets/icon.ico",
+      "executableName": "Suzul",
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Suzul",
+      "installerIcon": "desktop/assets/icon.ico",
+      "uninstallerIcon": "desktop/assets/icon.ico",
+      "installerHeaderIcon": "desktop/assets/icon.ico",
+      "artifactName": "Suzul-Setup-${version}.${ext}",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "portable": {
+      "artifactName": "Suzul-Portable-${version}.${ext}",
+      "requestExecutionLevel": "user"
+    }
+  }
+}

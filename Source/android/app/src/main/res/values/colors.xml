@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg">#1C6EA4</color>
+    <color name="accent">#FF5E30</color>
+    <color name="game_bg">#3187B3</color>
+</resources>

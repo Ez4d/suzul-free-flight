@@ -1,0 +1,35 @@
+SUZUL - SERBEST UCUS
+====================
+
+Suzul; kagit ucakla adalar, bulutlar ve gun batimi uzerinde ozgurce
+suzecegin rahat bir ucus oyunudur. Gorev, puan tablosu veya zaman baskisi yok.
+Windows, Android ve web surumleri vardir. Oyun cevrimdisi calisir.
+
+HEMEN DENE
+----------
+1. WEB: Web\index.html dosyasini guncel bir tarayicida ac.
+2. WINDOWS TASINABILIR: GitHub Releases bolumunden tasinabilir surumu indir
+   ve calistir; kurulum gerekmez.
+3. WINDOWS KURULUM: GitHub Releases bolumunden kurulum dosyasini indir.
+4. ANDROID: Android\Suzul-v1.0.0.apk dosyasini telefona aktarip ac.
+
+KONTROLLER
+----------
+Windows: W A S D / oklar = yon ver | Space = hizlan
+         C = kamera | H = arayuz | Esc / P = duraklat
+         F11 / Alt+Enter = tam ekran
+Android: Sol joystick = yon ver | sag dugme = hizlan
+         Android geri dugmesi = duraklat / menuye don
+
+EKRAN GORUNTULERI
+-----------------
+Screenshots\ klasorunde masaustu, web ve mobil goruntuler bulunur.
+Tum kurulum, gizlilik ve derleme bilgileri icin README.md dosyasina bak.
+
+NOTLAR
+------
+- Windows paketleri imzasizdir; SmartScreen bilinmeyen yayinci uyarisi
+  gosterebilir.
+- Android APK'si kendinden imzalidir. Imzalama anahtari ve parolalari
+  kaynak deposuna dahil edilmez.
+- Android APK'si fiziksel cihazda/emulator'de test edilmemistir.

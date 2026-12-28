@@ -1,0 +1,27 @@
+# Local dependencies and generated build output
+Source/node_modules/
+Source/pc-build/
+Source/android/.gradle/
+Source/android/app/build/
+Source/android/app/src/main/assets/www/
+Source/**/build/
+Source/desktop-build.log
+Source/android/android-build.log
+Source/test-results-*.json
+Source/tools/audit-strings.js
+
+# Signing credentials must remain local
+Source/android/keystore.properties
+Source/android/*.keystore
+Source/android/*.jks
+
+# Large Windows binaries are distributed through GitHub Releases
+PC/*.exe
+PC/*.blockmap
+
+# Local reference material and one-off debugging scripts may contain
+# paths to files outside this project.
+Screenshots/reference/
+Source/tools/debug-*.js
+Source/tools/inspect-raw.js
+Source/tools/preview-original.js

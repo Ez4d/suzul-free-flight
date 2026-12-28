@@ -1,35 +1,35 @@
-SUZUL - SERBEST UCUS
-====================
+SUZUL - FREE FLIGHT
+===================
 
-Suzul; kagit ucakla adalar, bulutlar ve gun batimi uzerinde ozgurce
-suzecegin rahat bir ucus oyunudur. Gorev, puan tablosu veya zaman baskisi yok.
-Windows, Android ve web surumleri vardir. Oyun cevrimdisi calisir.
+Suzul is a relaxing paper-plane flight game. Glide freely over islands,
+clouds, and sunsets. No missions, leaderboards, or time pressure. Available
+for Windows, Android, and web. The game works offline.
 
-HEMEN DENE
+TRY IT NOW
 ----------
-1. WEB: Web\index.html dosyasini guncel bir tarayicida ac.
-2. WINDOWS TASINABILIR: GitHub Releases bolumunden tasinabilir surumu indir
-   ve calistir; kurulum gerekmez.
-3. WINDOWS KURULUM: GitHub Releases bolumunden kurulum dosyasini indir.
-4. ANDROID: Android\Suzul-v1.0.0.apk dosyasini telefona aktarip ac.
+1. WEB: Open Web\index.html in a modern browser.
+2. WINDOWS PORTABLE: Download the portable edition from GitHub Releases and
+   run it; no installation is needed.
+3. WINDOWS INSTALLER: Download the installer from GitHub Releases and run it.
+4. ANDROID: Transfer Android\Suzul-v1.0.0.apk to your phone and open it.
 
-KONTROLLER
-----------
-Windows: W A S D / oklar = yon ver | Space = hizlan
-         C = kamera | H = arayuz | Esc / P = duraklat
-         F11 / Alt+Enter = tam ekran
-Android: Sol joystick = yon ver | sag dugme = hizlan
-         Android geri dugmesi = duraklat / menuye don
+CONTROLS
+--------
+Windows: W A S D / arrows = steer | Space = boost
+         C = camera | H = interface | Esc / P = pause
+         F11 / Alt+Enter = fullscreen
+Android: Left joystick = steer | right button = boost
+         Android Back button = pause / return to menu
 
-EKRAN GORUNTULERI
------------------
-Screenshots\ klasorunde masaustu, web ve mobil goruntuler bulunur.
-Tum kurulum, gizlilik ve derleme bilgileri icin README.md dosyasina bak.
+SCREENSHOTS
+-----------
+The Screenshots\ folder contains desktop, web, and mobile images.
+See README.md for setup, privacy, and build instructions.
 
-NOTLAR
-------
-- Windows paketleri imzasizdir; SmartScreen bilinmeyen yayinci uyarisi
-  gosterebilir.
-- Android APK'si kendinden imzalidir. Imzalama anahtari ve parolalari
-  kaynak deposuna dahil edilmez.
-- Android APK'si fiziksel cihazda/emulator'de test edilmemistir.
+NOTES
+-----
+- Windows packages are unsigned; SmartScreen may show an unknown publisher
+  warning.
+- The Android APK is self-signed. Signing keys and passwords are not included
+  in the source repository.
+- The Android APK has not been tested on a physical device or emulator.
